@@ -22,27 +22,6 @@ A modern, clean, and responsive web application for **REHASS Medizinische Praxis
 
 ---
 
-## 🛠️ Technologies Used
-
-- **HTML5** – Semantic structure and accessibility
-- **CSS3** – Custom styling, Flexbox/Grid layouts, and responsive design
-
----
-
-## 🚀 How to Run Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Navigate to the project folder:**
-   ```bash
-   cd REHASS-MEDIZINISCHE-PRAXIS
-   ```
-3. **Open the project:**
-   Double-click on `index.html` to view it directly in your browser.
-
----
 
 ## 📂 Project Structure
 
