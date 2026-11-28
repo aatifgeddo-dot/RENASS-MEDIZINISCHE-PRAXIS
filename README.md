@@ -55,18 +55,6 @@ A modern, clean, and responsive web application for **REHASS Medizinische Praxis
 
 ---
 
-## 👨‍💻 Author
-
-**Ataf Ibrahim Adam**  
-Full Stack Developer Trainee  
-- GitHub: [@aatifgeddo-dot](https://github.com)
-
-ibrahim adam
-	
-19:43 (1 minute ago)
-	
-	
-to me
 # 🏥 REHASS Medizinische Praxis – Hanover
 
 > **Gesundheit. Vertrauen. Für Sie da.**  
