@@ -122,5 +122,18 @@ A modern, clean, and responsive web application for **REHASS Medizinische Praxis
 **Ataf Ibrahim Adam**  
 Full Stack Developer Trainee  
 - GitHub: [@aatifgeddo-dot](https://github.com)
+- ## Technische Hinweis (Entwicklung)
+- <li<Hauptdatei:index.html</li>
+- </footer>
+<p>© 2026 RENAS MEDZINISCHE PRAXIS Alle Rechte vorbehalten.</p>
+<p>
+<a href="impressum.html">Impressum</a>
+<a href="datenschutz.html">Datenschutzerklärung</a>
+</footer>
+
+- **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fokus auf Responsives Webdesign für mobile Endgeräte
+- **Hinweis zur Nutzung:** Dieses Respository dient ausschlißlich Lern- und Entwicklung: alle Inhalte vorläufig.
+
+- 		GitHub | Impressum | Datenschuutz
 
 
