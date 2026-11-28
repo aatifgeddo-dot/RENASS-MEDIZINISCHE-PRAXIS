@@ -132,16 +132,6 @@ Beiträge zur Weiterentwicklung des Projekts sind herzlich willkommen:
 Dieses Projekt steht unter der **GPL-2.0 License** Lizenz (LICENSE) file für details
 
 
-
-	
-
-
-
-
-
-
----
-
 ## 👨‍💻 Author
 
 **Ataf Ibrahim Adam**  
