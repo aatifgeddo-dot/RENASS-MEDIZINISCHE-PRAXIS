@@ -123,6 +123,7 @@ A modern, clean, and responsive web application for **REHASS Medizinische Praxis
 Full Stack Developer Trainee  
 - GitHub: [@aatifgeddo-dot](https://github.com)
 - ## Technische Hinweis (Entwicklung)
+
 - <li>Hauptdatei:index.html</li>
 - </footer>
 
