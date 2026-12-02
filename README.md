@@ -151,6 +151,6 @@ Full Stack Developer Trainee
 - **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fokus auf Responsives Webdesign für mobile Endgeräte
 - **Hinweis zur Nutzung:** Dieses Respository dient ausschlißlich Lern- und Entwicklung: alle Inhalte vorläufig.
 
- 		GitHub | Impressum | Datenschuutz
+ 	GitHub | Impressum | Datenschutz
 
 
