@@ -137,6 +137,7 @@ Dieses Projekt steht unter der **GPL-2.0 License** Lizenz (LICENSE) file für de
 **Ataf Ibrahim Adam**  
 Full Stack Developer Trainee  
 - GitHub: [@aatifgeddo-dot](https://github.com)
+  
  ## Technische Hinweis (Entwicklung)
 
  <li>Hauptdatei:index.html</li>
