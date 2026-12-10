@@ -153,5 +153,6 @@ Full Stack Developer Trainee
 - **Hinweis zur Nutzung:** Dieses Respository dient ausschlißlich Lern- und Entwicklung: alle Inhalte vorläufig.
 
  	GitHub | Impressum | Datenschutz
+  </div>
 
 
