@@ -24,7 +24,8 @@ Ein umfassendes System zur Verwaltung von Arztpraxen und medizinischen Zentren. 
 
 ## 🛠️ Verwendete Technologien (Tech Stack)
 
-> *(Hinweis: Passen Sie diese Liste an die tatsächlich in Ihrem Projekt verwendeten Technologien an)*
+
+ *(Hinweis: Passen Sie diese Liste an die tatsächlich in Ihrem Projekt verwendeten Technologien an)*
 
 * **Frontend:** HTML5, CSS3, JavaScript (oder React / Vue / Angular)
 * **Backend:** Node.js / Express (oder Laravel / Django / ASP.NET)
