@@ -135,7 +135,8 @@ Dieses Projekt steht unter der **GPL-2.0 License** Lizenz (LICENSE) file für de
 
 ## 👨‍💻 Author
 
-**Ataf Ibrahim Adam**  
+**Ataf Ibrahim Adam** 
+
 Full Stack Developer Trainee  
 - GitHub: [@aatifgeddo-dot](https://github.com)
   
