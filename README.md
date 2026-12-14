@@ -130,7 +130,7 @@ Beiträge zur Weiterentwicklung des Projekts sind herzlich willkommen:
 
 ## 📄 Lizenz (License)
 
-Dieses Projekt steht unter der **GPL-2.0-License** Lizenz (LICENSE) file für details
+Dieses Projekt steht unter der **GPL-2.0-License** Lizenz [LICENSE](LICENSE) file für details
 
 
 ## 👨‍💻 Author
