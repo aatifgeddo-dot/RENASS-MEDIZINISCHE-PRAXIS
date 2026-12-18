@@ -1,9 +1,4 @@
-ibrahim adam
-	
-21:04 (0 minutes ago)
-	
-	
-to me
+
 import json
 from datetime import date, datetime
 
