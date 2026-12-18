@@ -1,0 +1,20 @@
+ibrahim adam
+	
+20:57 (0 minutes ago)
+	
+	
+to me
+from datetime import date, datetime
+
+# 1. Get today's date (YYYY-MM-DD)
+today = date.today()
+print(today)  # Example: 2026-12-18
+
+# 2. Format the date (DD/MM/YYYY)
+formatted_date = today.strftime("%d/%m/%Y")
+print(formatted_date)  # Example: 18/12/2026
+
+# 3. Get current date and time
+now = datetime.now()
+print(now.strftime("%Y-%m-%d %H:%M:%S"))
+
