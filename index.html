@@ -954,6 +954,50 @@ document.getElementById("message").textContent =
 });
 
 </script>
+  aatif geddö <aatifgeddo@gmail.com>
+	
+21:16 (0 minutes ago)
+	
+	
+to ibrahimkosti113@gmail.com
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Data Display</title>
+</head>
+<body>
+
+<div id="date-container">
+<p><strong>التاريخ المنسق:</strong> <span id="formatted-date">...</span></p>
+<p><strong>تاريخ ISO:</strong> <span id="iso-date">...</span></p>
+<p><strong>آخر تحديث:</strong> <span id="timestamp">...</span></p>
+</div>
+
+<p id="error-msg" style="color: red;"></p>
+
+<script>
+fetch('./data/output.json')
+.then(function(response) {
+if (!response.ok) {
+throw new Error('HTTP error! Status: ' + response.status);
+}
+return response.json();
+})
+.then(function(data) {
+document.getElementById('formatted-date').textContent = data.formatted_date;
+document.getElementById('iso-date').textContent = data.iso_date;
+document.getElementById('timestamp').textContent = data.timestamp;
+})
+.catch(function(error) {
+document.getElementById('error-msg').textContent = 'Error: ' + error.message;
+});
+</script>
+
+</body>
+</html>
+
+
 
 </body>
 </html>
