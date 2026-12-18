@@ -1,9 +1,4 @@
-ibrahim adam
-	
-20:57 (0 minutes ago)
-	
-	
-to me
+
 from datetime import date, datetime
 
 # 1. Get today's date (YYYY-MM-DD)
