@@ -1,0 +1,27 @@
+name: Update Date JSON
+on:
+  schedule:
+    - cron: '0 0 * * *' # يعمل يومياً في منتصف الليل
+  workflow_dispatch:    # يسمح لك بتشغيله يدوياً متى شئت
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Run script
+        run: python data/generate_data.py
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data/output.json
+          git commit -m "Update output.json" || exit 0
+          git push
