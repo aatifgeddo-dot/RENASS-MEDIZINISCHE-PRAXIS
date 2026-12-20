@@ -1,9 +1,4 @@
-ibrahim adam
-	
-08:37 (0 minutes ago)
-	
-	
-to me
+
 const fs = require('fs');
 
 const data = {
